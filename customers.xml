@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- customers: the root element, game = selected game -->
+<customers game="Neon Circuit">
+    <!-- customer: one record with a unique id -->
+    <customer id="C001">
+        <!-- name: full name -->
+        <name>Aisha Noor</name>
+        <!-- phone: phone number -->
+        <phone>0000000001</phone>
+    </customer>
+    <customer id="C002">
+        <name>Mona Ali</name>
+        <phone>0000000002</phone>
+    </customer>
+<customer id="1222544"><name>tota</name><phone>0112211</phone></customer></customers>

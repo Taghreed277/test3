@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #01020a;
+    color: white;
+    margin: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #38bdf8;
+    border: 2px solid #38bdf8;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+.offer {
+    background-color: #374151;
+    padding: 10px 20px;
+    border: 1px dashed #38bdf8;
+    border-radius: 10px;
+}
+
+nav a {
+    background-color: #38bdf8;
+    color: #111827;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.left-box {
+    width: 35%;
+    background-color: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.left-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card-info {
+    background-color: #374151;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.social {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.right-box {
+    width: 65%;
+    background-color: #1f2937;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.games-row {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.game-item {
+    width: 33%;
+    background-color: #374151;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.game-item img {
+    width: 100%;
+    height: 140px;
+    border-radius: 6px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #020914;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.order-box {
+    max-width: 500px;
+    margin: auto;
+    background-color: #01050e;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.order-box h2 {
+    text-align: center;
+    color: #e0e7eb;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.row input {
+    width: 55%;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.select-area {
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid #38bdf8;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.select-area select, .select-area input {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+}
+
+#customer-management {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1f2937;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#customer-management input {
+    padding: 8px;
+    margin: 6px;
+    border-radius: 6px;
+}
+
+#customer-management table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#customer-management th, #customer-management td {
+    border: 1px solid #38bdf8;
+    padding: 8px;
+}
+
+/* Bigger order form on the game page */
+.right-box .order-box {
+    max-width: 600px;
+    zoom: 1.5;
+}
